@@ -6,14 +6,6 @@ The purpose of this repository is to practice Java programming concepts through 
 It helps improve problem-solving skills, understand Java fundamentals, and build a strong foundation for automation testing 
 and technical interviews.
 
-## Topics Covered
-
-- Count Digits
-- Factorial
-- Factors of a Number
-- Fibonacci Series
-- Sum of Digits
-
 ## Technologies Used
 
 - Java

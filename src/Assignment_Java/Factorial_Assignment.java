@@ -7,7 +7,7 @@ public class Factorial_Assignment {
 			int num =6;
 			int factorial =1;
 			
-			for(num=6;num>=1;num--) 
+			for(num=6;num>=1;num--) // for(int i=1;i<=num;i++)
 			{
 				
 				factorial=factorial * num;

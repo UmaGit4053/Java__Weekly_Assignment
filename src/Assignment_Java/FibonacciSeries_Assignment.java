@@ -7,7 +7,7 @@ public class FibonacciSeries_Assignment {
 		int current =1;
 		int next;
 		
-		// fibonacciseries is based on added previous 2 number
+		// fibonacci series is based on added previous 2 number
 		
 		System.out.println("First 10 of Fibonacci Series:");
 		

@@ -14,6 +14,12 @@ public class CountDigits_Assignment {
 			
 		}
 		
+//		int num = 987654;
+//		for (;num>0;) {
+//			
+//			count++;
+//			num=num/10;
+//		}
 		System.out.println("Number of digits = "+count);
 		
 	}
